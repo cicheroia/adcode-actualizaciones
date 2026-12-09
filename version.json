@@ -1,11 +1,11 @@
 {
- "version": "3.12.1",
- "url": "https://github.com/cicheroia/adcode-actualizaciones/releases/download/v3.12.1/sistema-adcode-3.12.1.bin",
- "sha256": "0a7263017c4f7c6cf90e7e17c6482ad23bd0385516cb4e42827fdf5c01c5f13e",
- "iv": "vEpRPXSyDZbK3BuH",
- "tamano": 21071531,
- "notas": "",
- "fecha": "2026-11-16T22:53:04+00:00",
+ "version": "3.13.0",
+ "url": "https://github.com/cicheroia/adcode-actualizaciones/releases/download/v3.13.0/sistema-adcode-3.13.0.bin",
+ "sha256": "57917cf96288d4c9696cb2793336dc5eaba8b3e7552f4a536f60d86277ee9991",
+ "iv": "oEqbo6fVwXhv+faZ",
+ "tamano": 24967054,
+ "notas": "- Nuevo Previs. Antes de gastar en el video ves la historia armada en 3D simple, con la cámara, los movimientos y los tiempos de cada plano, y la puedes corregir marcando el cuadro o dictando lo que quieres cambiar. No hace falta instalar nada y no cuesta créditos. Si lo pides, te llega al celular como un video.\n- Tres recetas nuevas para pedir un video entero. Un documental para YouTube, una animación 2D hecha con ilustraciones recortadas que se mueven, y un video en 3D con Blender, de un producto o de un espacio que la cámara recorre. Le pides el video y Claude sigue la receta de punta a punta.\n- Nueva Revisión, como en Frame.io. Pausas el video en el cuadro que quieres, dibujas encima lo que está mal y escribes la nota. Claude ve cada nota con su cuadro marcado y las corrige una por una.\n- Dos modelos de video nuevos, Vivix y Magi 2, cada uno con su guía para que Claude les escriba el pedido como lo entienden. Vivix sale mucho más barato que los otros y se conecta con su clave en Ajustes. Magi 2 va por Evolink, con la misma clave de siempre.\n- Si haces 3D, ahora puedes usar Blender desde el sistema. Claude arma la escena por código, te muestra una vista previa antes del render y puede pasar una imagen a un modelo 3D con Tripo. Lo que en tu computadora tardaría horas se puede renderizar en la nube, y te dice lo que cuesta antes de arrancar.\n- Si tienes el plan pago de ChatGPT, las imágenes pueden salir con Codex sin gastar créditos.\n- Música hecha a medida con Suno. Te llegan dos temas por pedido para que elijas de oído, y si te gusta uno puedes pedir otro con el mismo carácter.\n- Si en un video quedó mal dicha una palabra o una frase, se rehace solo esa voz, a tiempo con la boca y con la misma voz, sin volver a generar la toma.\n- La voz final de una toma, con la voz de verdad de cada persona sobre lo que ya se generó, y el doblaje de un video a otro idioma sin rehacerlo. En los dos ves el costo antes.\n- La tabla de imágenes al día, con GPT Image 2.6 y Nano Banana 3 para los paisajes en 3D. Si alguien pide un modelo viejo, va solo al que lo reemplaza.\n- En el Editor, un video hecho de imágenes se arma con las imágenes mismas, cada una con su movimiento, y un documental entero entra a la mesa desde su lista de planos, con sus gráficos animados.\n- Cada proyecto tiene su look, que se elige una vez y se pone al exportar sobre todo el video.\n- Los videos largos se exportan por tramos, así un documental de varios minutos termina sin trabarse.\n- Herramientas nuevas para terminar afuera, si las usas. Pasas el corte a CapCut con todo suelto para retocarlo, o cada pista a Logic para mezclarla. Y en las caricaturas, un ojo con dos pupilas o una mano con uñas se arreglan sin volver a generar.\n- Liberar espacio es más cuidadoso. Nunca te propone lo que puede ser un video final, aunque todavía no esté en Entrega.\n- Mejoras de seguridad y arreglos varios.",
+ "fecha": "2026-12-09T23:11:14+00:00",
  "formato": 1,
- "firma": "Y2MMeI6wA+O4RSeYA3z72iwJ2w/IPl3smWjiy4/TUv+4tsSfo2+WqADR00OXKIgrAKmXvAltbo0VlkeLY7TSBA=="
+ "firma": "W85zU1eaGWSHDUrRWx7832Xu9R/8yhALl/8m7ShOlIvuiI+UNaU9xpVPFgWwvErY82Svztp9fM3XreVI1oTBDA=="
 }
